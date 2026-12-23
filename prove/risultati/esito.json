@@ -1,0 +1,57 @@
+{
+ "modello": "claude -p (haiku)",
+ "sospesi": {
+  "mail": 60,
+  "doppie_scartate": 2,
+  "secondi": 22.8,
+  "casella_identica": true,
+  "comandi": [
+   "CAPABILITY",
+   "EXAMINE",
+   "LIST",
+   "LOGIN",
+   "LOGOUT",
+   "UID FETCH",
+   "UID SEARCH"
+  ],
+  "attesi": 16,
+  "giusti": 16,
+  "mancati": 0,
+  "inventati": 1,
+  "da_controllare": 0,
+  "giorni_giusti": 16,
+  "tipo_giusto": 16,
+  "chiuse_attese": 11,
+  "chiuse_giuste": 10,
+  "dettagli": [
+   [
+    "a11",
+    "inventato",
+    "noi",
+    "Sopralluogo bar stazione da fissare con Omar",
+    "la metto in calendario e la chiamo per il sopralluogo della settimana prossima"
+   ]
+  ]
+ },
+ "documenti": {
+  "mail": 60,
+  "doppie_scartate": 2,
+  "secondi": 15.9,
+  "casella_identica": true,
+  "comandi": [
+   "CAPABILITY",
+   "EXAMINE",
+   "LIST",
+   "LOGIN",
+   "LOGOUT",
+   "UID FETCH",
+   "UID SEARCH"
+  ],
+  "attesi": 29,
+  "giusti": 29,
+  "mancati": 0,
+  "sbagliati": 0,
+  "mandati_a_controllare": 0,
+  "dettagli": []
+ }
+}

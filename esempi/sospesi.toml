@@ -1,0 +1,13 @@
+# Modalita' "in sospeso". La password NON va qui: variabile d'ambiente POSTA_PASSWORD.
+modo = "sospesi"
+noi = ["@studio-esempio.example"]        # i nostri indirizzi, o tutto il dominio con la chiocciola davanti
+giorni = 60                              # quanto indietro guardare
+link = "gmail"                           # solo per Gmail: collegamento diretto alla mail. Altrimenti togliere la riga
+uscita = "uscita"
+ricorda_giorni = 30                      # per quanto non rimandare al modello le conversazioni non cambiate (0 = mai ricordare)
+cancella_dopo_giorni = 15                # senza un elenco nuovo, pagina e foglio si cancellano (0 = mai)
+
+[casella]
+server = "imap.example"
+utente = "elenco@studio-esempio.example"
+# inviata = "Posta inviata"              # solo se il programma non la trova da solo

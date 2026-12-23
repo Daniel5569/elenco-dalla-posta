@@ -1,0 +1,8 @@
+{
+ "Bar Tre Fontane": ["arrivato", "arrivato"],
+ "Officina Lupi": ["manca", "arrivato"],
+ "Panificio Serafini": ["da_controllare", "manca"],
+ "Idraulica Fabbri": ["manca", "da_controllare"],
+ "Libreria Quercia": ["arrivato", "arrivato"],
+ "Pizzeria Il Molo": ["manca", "arrivato"]
+}

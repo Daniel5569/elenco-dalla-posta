@@ -1,0 +1,31 @@
+{
+ "modello": "claude -p (haiku)",
+ "mail": 18,
+ "doppie_scartate": 0,
+ "secondi": 32.5,
+ "casella_identica": true,
+ "comandi": [
+  "CAPABILITY",
+  "EXAMINE",
+  "LIST",
+  "LOGIN",
+  "LOGOUT",
+  "UID FETCH",
+  "UID SEARCH"
+ ],
+ "attesi": 12,
+ "giusti": 11,
+ "passati_per_buoni": 0,
+ "detti_mancanti_ma_arrivati": 0,
+ "in_piu_da_controllare": 1,
+ "altro": 0,
+ "dettagli": [
+  [
+   "Officina Lupi",
+   "Ricevute delle piccole spese",
+   "atteso arrivato, detto da_controllare",
+   "Il mese indicato non si ritrova nella mail.",
+   "DOCUMENTO COMMERCIALE"
+  ]
+ ]
+}

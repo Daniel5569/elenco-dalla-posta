@@ -1,0 +1,19 @@
+# Modalita' "documenti". La password NON va qui: variabile d'ambiente POSTA_PASSWORD.
+modo = "documenti"
+noi = ["@contabile-esempio.example"]
+giorni = 60
+# mese = "2026-11"                       # se manca: il mese scorso
+uscita = "uscita"
+ricorda_giorni = 30                      # per quanto non rimandare al modello le conversazioni non cambiate (0 = mai ricordare)
+cancella_dopo_giorni = 15                # senza un elenco nuovo, pagina e foglio si cancellano (0 = mai)
+# foto = false                           # non leggere foto e scansioni (di base si leggono e vanno al modello)
+
+[casella]
+server = "imap.example"
+utente = "documenti@contabile-esempio.example"
+
+[[cliente]]
+nome = "Bar Esempio"
+referente = "Anna"
+indirizzi = ["anna@bar-esempio.example"]
+documenti = ["Estratto conto bancario", "Estratto conto della carta", "Ricevute delle piccole spese"]

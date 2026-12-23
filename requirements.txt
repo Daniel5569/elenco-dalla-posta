@@ -1,0 +1,9 @@
+httpx
+pydantic
+openpyxl
+pdfplumber
+pypdfium2
+pillow
+# per la prova con le caselle inventate e per i test
+reportlab
+pytest
